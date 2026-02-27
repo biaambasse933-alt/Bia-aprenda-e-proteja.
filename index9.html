@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Checklist de Educação Digital Crítica</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        p {
+            text-align: center;
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            background: #ecf0f1;
+            margin-bottom: 12px;
+            padding: 15px;
+            border-left: 6px solid #3498db;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: background 0.2s;
+        }
+
+        li.completed {
+            background: #d4edda;
+            border-left-color: #28a745;
+            text-decoration: line-through;
+            color: #155724;
+        }
+
+        button {
+            padding: 6px 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            background: #3498db;
+            color: white;
+            transition: background 0.2s;
+        }
+
+        button:hover {
+            background: #2980b9;
+        }
+
+        .reset-btn {
+            display: block;
+            margin: 20px auto 0;
+            background: #e74c3c;
+        }
+
+        .reset-btn:hover {
+            background: #c0392b;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Checklist de Aprenda e Proteja</h1>
+    <p>Marque os hábitos que você pratica para um uso consciente, ético e crítico da internet.</p>
+
+    <ul id="checklist">
+        <li><span>Verifico a fonte antes de compartilhar informações.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Comparo informações em várias fontes confiáveis.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Diferencio fato de opinião.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Evito espalhar notícias falsas ou rumores.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Protejo minhas senhas e dados pessoais online.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Reviso as configurações de privacidade das redes sociais.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Uso tempo de tela de forma equilibrada.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Faço pausas regulares durante o uso da tecnologia.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Não pratico nem tolero cyberbullying.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Denuncio conteúdos nocivos ou violentos online.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Diversifico minhas fontes de informação.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Questiono quem se beneficia da informação.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Analiso anúncios e conteúdos patrocinados.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Produzo e compartilho conteúdo de forma responsável.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Cuido da minha pegada digital e reputação online.</span> <button onclick="toggleItem(this)">✔</button></li>
+        <li><span>Trato os outros com respeito e ética na internet.</span> <button onclick="toggleItem(this)">✔</button></li>
+    </ul>
+<br> <br>
+<button class="voltar"><a href="index3.html.html" style="color: #ecf0f1; text-decoration: none;">⬅ Voltar</button>
+</div>
+
+<script>
+    function toggleItem(button) {
+        const li = button.parentElement;
+        li.classList.toggle('completed');
+    }
+
+    function resetChecklist() {
+        const items = document.querySelectorAll('#checklist li');
+        items.forEach(item => item.classList.remove('completed'));
+    }
+
+</script>
+
+</body>
+</html>
